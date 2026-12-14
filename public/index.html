@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La bande – Victor, Martin, Flo et Lucas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="wrap hero">
+  <h1>Quatre potes, quatre jeux.</h1>
+  <p>Un site fait par le petit goblin pour sa bande. Chaque jeu est basé sur un membre du groupe, et sur ce qu'il fait de mieux.</p>
+  <div class="crew" id="crew"></div>
+</header>
+<main class="wrap">
+  <div class="games" id="games"></div>
+</main>
+<footer class="wrap foot">Fait par Victor, le petit goblin. Lucas est invité à tester, s'il passe.</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="panel">
+    <div class="phead"><h2 id="gtitle"></h2><button class="x" id="close" aria-label="Fermer">✕</button></div>
+    <p class="help" id="ghelp"></p>
+    <div class="stage" id="stage"></div>
+  </div>
+</div>
+<script src="js/main.js"></script>
+<script src="js/games.js"></script>
+</body>
+</html>
